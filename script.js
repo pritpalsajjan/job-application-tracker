@@ -291,16 +291,17 @@ const needsFollowUp = applications.filter(app =>
 
 /* Sort most overdue first */
 needsFollowUp.sort((a, b) => b.daysAgo - a.daysAgo);
+/*Adding a simple priority score logic*/
+needsFollowUp.forEach(app =>{app.priority = app.daysAgo +(app.status ==="applied" ? 5:0);});
 
-/* Print results */
+/* Print the results */
 /* CHANGE: Added check for empty list so the user gets a clear message */
-if (needsFollowUp.length === 0) {
-  console.log("No applications need a follow-up");
-} else {
-  for (const app of needsFollowUp) {
-    console.log(`Follow up: ${app.company} – ${app.role}, ${app.daysAgo} days`);
-  }
-
+if (needsFollowUp.length === 0)
+    {console.log("No applications need a follow up");
+    }else {
+      for (const app of needsFollowUp)
+      {console.log(`Follow up: ${app.company} - ${app.role}, ${app.daysAgo}   days, priority ${app.priority}`)
+        }
   /* CHANGE: Fixed grammar so it says "1 application" or "N applications" */
   const word = needsFollowUp.length === 1 ? "application" : "applications";
   console.log(`${needsFollowUp.length} ${word} need a follow-up`);
