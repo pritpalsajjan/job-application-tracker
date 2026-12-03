@@ -1,285 +1,286 @@
-
-/* Job applications I fabricated the status of applications */
+/*
+Keeping the same list of the companies from my previous exercise as these jobs and company are publicly displayed and only thing I did was fabricated the application status for each listing
+*/
 const applications = [
   { 
-    company: "Lakeshore Logistics", 
-    role: "Office Systems Assistant", 
+    company: "AmeriHealth Caritas", 
+    role: "Director IT, Clinical Applications", 
     daysAgo: 18, 
-    status: "rejected", 
-    replied: true 
-  },
-  { 
-    company: "Ridgeview Health", 
-    role: "Operations Analyst", 
-    daysAgo: 1, 
-    status: "interview", 
-    replied: true 
-  },
-  { 
-    company: "Maple Street Credit Union", 
-    role: "Junior Data Analyst", 
-    daysAgo: 9, 
     status: "applied", 
     replied: false 
   },
   { 
-    company: "Northcoast Analytics", 
-    role: "Junior Web Developer", 
-    daysAgo: 21, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Brightwater Utilities", 
-    role: "Technical Support Specialist", 
-    daysAgo: 15, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Harbor Light Insurance", 
-    role: "Junior Web Developer", 
-    daysAgo: 30, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Cuyahoga Data Co.", 
-    role: "Office Systems Assistant", 
-    daysAgo: 6, 
-    status: "rejected", 
-    replied: true 
-  },
-  { 
-    company: "Ironbridge Manufacturing", 
-    role: "Customer Success Associate", 
-    daysAgo: 17, 
-    status: "rejected", 
-    replied: true 
-  },
-  { 
-    company: "Summit Pediatric Group", 
-    role: "Junior Data Analyst", 
-    daysAgo: 18, 
-    status: "rejected", 
-    replied: true 
-  },
-  { 
-    company: "Greenfield Grocers", 
-    role: "Office Systems Assistant", 
-    daysAgo: 1, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Old Mill Software", 
-    role: "Junior Data Analyst", 
-    daysAgo: 22, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Bluestone Bank", 
-    role: "QA Tester", 
-    daysAgo: 19, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Riverbend Schools", 
-    role: "Junior Web Developer", 
-    daysAgo: 21, 
-    status: "interview", 
-    replied: true 
-  },
-  { 
-    company: "Keystone Freight", 
-    role: "QA Tester", 
-    daysAgo: 20, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Lantern Media", 
-    role: "QA Tester", 
-    daysAgo: 5, 
-    status: "rejected", 
-    replied: true 
-  },
-  { 
-    company: "Silverline Pharmacy", 
-    role: "IT Help Desk Technician", 
-    daysAgo: 9, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Oakhurst Property", 
-    role: "Junior Web Developer", 
-    daysAgo: 8, 
-    status: "interview", 
-    replied: true 
-  },
-  { 
-    company: "Cedar Point Hospitality", 
-    role: "Technical Support Specialist", 
-    daysAgo: 25, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Union Square Legal", 
-    role: "IT Help Desk Technician", 
-    daysAgo: 10, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Westgate Retail", 
-    role: "Technical Support Specialist", 
-    daysAgo: 16, 
-    status: "interview", 
-    replied: true 
-  },
-  { 
-    company: "Copperleaf Energy", 
-    role: "Customer Success Associate", 
-    daysAgo: 15, 
-    status: "rejected", 
-    replied: true 
-  },
-  { 
-    company: "Foundry Robotics", 
-    role: "Data Support Specialist", 
-    daysAgo: 17, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Pinecrest Senior Living", 
-    role: "Junior Web Developer", 
-    daysAgo: 30, 
-    status: "interview", 
-    replied: true 
-  },
-  { 
-    company: "Harborview Port Authority", 
-    role: "QA Tester", 
-    daysAgo: 16, 
-    status: "rejected", 
-    replied: true 
-  },
-  { 
-    company: "Clearwater Labs", 
-    role: "Office Systems Assistant", 
-    daysAgo: 30, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Granite State Mutual", 
-    role: "IT Help Desk Technician", 
-    daysAgo: 9, 
-    status: "rejected", 
-    replied: true 
-  },
-  { 
-    company: "Meadowbrook Dental", 
-    role: "IT Help Desk Technician", 
-    daysAgo: 22, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Ember Coffee Roasters", 
-    role: "Operations Analyst", 
-    daysAgo: 17, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Northfield Library", 
-    role: "Customer Success Associate", 
-    daysAgo: 30, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Tidewater Shipping", 
-    role: "Office Systems Assistant", 
-    daysAgo: 30, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Starling Marketing", 
-    role: "Junior Data Analyst", 
-    daysAgo: 10, 
-    status: "applied", 
-    replied: false 
-  },
-  { 
-    company: "Quarry Hill Construction", 
-    role: "Junior Data Analyst", 
-    daysAgo: 22, 
-    status: "interview", 
-    replied: true 
-  },
-  { 
-    company: "Bayside Clinic", 
-    role: "Web Content Coordinator", 
-    daysAgo: 10, 
-    status: "rejected", 
-    replied: true 
-  },
-  { 
-    company: "Fairmont Hotels Group", 
-    role: "IT Help Desk Technician", 
+    company: "CVS Health", 
+    role: "Principal Data Architect", 
     daysAgo: 12, 
     status: "applied", 
     replied: false 
   },
   { 
-    company: "Elmwood Engineering", 
-    role: "QA Tester", 
-    daysAgo: 24, 
+    company: "Revecore", 
+    role: "Senior Director, Data Architecture", 
+    daysAgo: 8, 
     status: "applied", 
     replied: false 
   },
   { 
-    company: "Prairie Wind Farms", 
-    role: "Data Support Specialist", 
+    company: "Emory University", 
+    role: "Director of Data Architecture", 
+    daysAgo: 15, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "NTT Data", 
+    role: "Principal Data Architect", 
+    daysAgo: 9, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "OncoHealth", 
+    role: "Director of Data & Analytics", 
+    daysAgo: 22, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "CohnReznick", 
+    role: "Data Architecture Lead", 
+    daysAgo: 6, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Nationwide", 
+    role: "Enterprise Data Architect", 
+    daysAgo: 14, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Axiome", 
+    role: "Director of Data Architecture", 
+    daysAgo: 11, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Avery Dennison", 
+    role: "Principal Data Architect", 
+    daysAgo: 19, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Gifthealth", 
+    role: "Data Platform Architect", 
+    daysAgo: 7, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Kemper", 
+    role: "Director, Data Architecture", 
+    daysAgo: 16, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Latent Health", 
+    role: "Senior Data Architect", 
+    daysAgo: 10, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Mercury Insurance", 
+    role: "Principal Data Architect", 
+    daysAgo: 13, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "SHL International", 
+    role: "Director of Data Platforms", 
+    daysAgo: 5, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Supplier.io", 
+    role: "Enterprise Data Architect", 
+    daysAgo: 21, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Patra Corporation", 
+    role: "Data Architecture Director", 
+    daysAgo: 4, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Stryker", 
+    role: "Principal Data Architect", 
     daysAgo: 17, 
-    status: "offer", 
-    replied: true 
-  },
-  { 
-    company: "Kingsbury Auto Parts", 
-    role: "Customer Success Associate", 
-    daysAgo: 23, 
     status: "applied", 
     replied: false 
   },
   { 
-    company: "Lighthouse Nonprofit Network", 
-    role: "Technical Support Specialist", 
+    company: "Medallia", 
+    role: "Director of Data Architecture", 
+    daysAgo: 8, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Harnham", 
+    role: "Senior Data Architect", 
+    daysAgo: 12, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Egen", 
+    role: "Principal Data Architect", 
+    daysAgo: 9, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Beacon Pointe", 
+    role: "Director of Data & Analytics", 
+    daysAgo: 15, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "3Cloud", 
+    role: "Data Architecture Lead", 
+    daysAgo: 6, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Comagine Health", 
+    role: "Enterprise Data Architect", 
+    daysAgo: 11, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Bon Secours Mercy", 
+    role: "Principal Data Architect", 
     daysAgo: 18, 
     status: "applied", 
     replied: false 
   },
   { 
-    company: "Redwood Payroll", 
-    role: "Junior Data Analyst", 
-    daysAgo: 30, 
+    company: "Pivotal Health", 
+    role: "Director of Data Architecture", 
+    daysAgo: 7, 
     status: "applied", 
     replied: false 
   },
   { 
-    company: "Sunrise Home Care", 
-    role: "Technical Support Specialist", 
-    daysAgo: 24, 
-    status: "rejected", 
-    replied: true 
+    company: "Relation Insurance", 
+    role: "Senior Data Architect", 
+    daysAgo: 13, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Crowe", 
+    role: "Principal Data Architect", 
+    daysAgo: 10, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "MedRisk", 
+    role: "Director of Data Platforms", 
+    daysAgo: 16, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Versapay", 
+    role: "Data Architecture Director", 
+    daysAgo: 5, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "CuraLinc Health", 
+    role: "Enterprise Data Architect", 
+    daysAgo: 20, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Ascension", 
+    role: "Principal Data Architect", 
+    daysAgo: 9, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "TriEdge Investment", 
+    role: "Director of Data Architecture", 
+    daysAgo: 14, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Huron", 
+    role: "Senior Data Architect", 
+    daysAgo: 8, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Cutter", 
+    role: "Principal Data Architect", 
+    daysAgo: 12, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "AllState", 
+    role: "Director of Data Architecture", 
+    daysAgo: 17, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "BridgeNext", 
+    role: "Data Platform Architect", 
+    daysAgo: 6, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Ahead", 
+    role: "Enterprise Data Architect", 
+    daysAgo: 11, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Bonterra", 
+    role: "Sr. Data Architect-Enterprise Data", 
+    daysAgo: 14, 
+    status: "applied", 
+    replied: false 
+  },
+  { 
+    company: "Deloitte", 
+    role: "Senior Manager Data Lead", 
+    daysAgo: 10, 
+    status: "applied", 
+    replied: false 
   }
 ];
 
