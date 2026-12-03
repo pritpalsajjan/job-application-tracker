@@ -1,20 +1,21 @@
 body {
   font-family: system-ui, -apple-system, Arial, sans-serif;
-  background-color: #f8fafc;
-  color: #1e293b;
+  background-color: #f1f5f9;
+  color: #0f172a;
   margin: 0;
   padding: 2.5rem;
   line-height: 1.6;
 }
 
 h1 {
-  color: #0f172a;
+  color: #1e3a8a;
   font-size: 1.75rem;
   font-weight: 600;
   margin-bottom: 0.5rem;
 }
 
 p {
-  color: #475569;
+  color: #334155;
   margin-top: 0;
+  margin-bottom: 0.75rem;
 }
