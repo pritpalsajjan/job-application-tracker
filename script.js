@@ -290,8 +290,9 @@ const needsFollowUp = applications.filter(app =>
 );
 
 /* Sort most overdue first */
-needsFollowUp.sort((a, b) => b.daysAgo - a.daysAgo);
-/*Adding a simple priority score logic*/
+needsFollowUp.sort ((a,b) => b.daysAgo - a.daysAgo);
+
+/* Adding a simple priority score logice */
 needsFollowUp.forEach(app =>{app.priority = app.daysAgo +(app.status ==="applied" ? 5:0);});
 
 /* Print the results */
