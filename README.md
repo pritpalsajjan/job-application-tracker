@@ -19,7 +19,7 @@ This tool checks the list for you, keeps only the ones that need attention, and 
 
 ## How to run it
 
-1. Open the live page:https://github.com/pritpalsajjan/job-application-tracker/new/main
+1. Open the live page: https://pritpalsajjan.github.io/job-application-tracker/
 2. Or click Code → Download ZIP, unzip the folder, and open `index.html` in any browser.
 
 You will see the follow-up list (most overdue first, with priority scores) and the total count at the end.
